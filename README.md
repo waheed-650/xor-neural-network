@@ -28,7 +28,7 @@ After training: [0. 1. 1. 0.]
 
 ## How to Run
 1. Download ZIP or clone:
-git clone https://github.com/waheedhanfy-sudo/xor-neural-network.git
+git clone https://github.com/waheed-650/xor-neural-network.git
 cd xor-neural-network
 
 2. Install libraries:
