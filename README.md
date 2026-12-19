@@ -1,6 +1,6 @@
 # XOR Neural Network From Scratch
 
-Build your first neural network in Python, step by step.
+Build our first neural network in Python, step by step.
 No PyTorch. No TensorFlow. Only NumPy.
 
 ## Problem: Stair Light
